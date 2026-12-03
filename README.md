@@ -1,10 +1,25 @@
 # 🚀 AI-Powered Personal Portfolio with Tidio Integration
 
-[![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-000000?style=for-the-badge&logo=vercel)](https://rajansportfolio.vercel.app) [![Next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js)](https://nextjs.org/) [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/) [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/) [![Tidio](https://img.shields.io/badge/Tidio-AI%20Chat-00D084?style=for-the-badge&logo=tidio)](https://www.tidio.com/)
+[![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-000000?style=for-the-badge&logo=vercel)](https://rajansportfolio.vercel.app) [![Next.js](https://img.shields.io/badge/Next.js-15.1.0-black?style=for-the-badge&logo=next.js)](https://nextjs.org/) [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/) [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/) [![Tidio](https://img.shields.io/badge/Tidio-AI%20Chat-00D084?style=for-the-badge&logo=tidio)](https://www.tidio.com/)
 
-> **A modern, AI-powered personal portfolio built with Next.js 14, TypeScript, and Tailwind CSS, featuring intelligent Tidio chat integration and stunning UI**
+> **A modern, AI-powered personal portfolio built with Next.js 15.1.0, TypeScript, and Tailwind CSS, featuring intelligent Tidio chat integration and stunning UI**
 
 Showcasing the journey as a MERN Stack Developer with interactive features, AI assistance, and professional design
+
+## Project at a glance
+
+**[Live portfolio](https://rajansportfolio.vercel.app/) · [Developer profile](https://github.com/RAJAN-115) · [AI agent instructions](AGENTS.md)**
+
+- **Problem:** Present projects, skills and contact information in one interactive portfolio.
+- **Implementation:** Next.js, React, TypeScript and Tailwind CSS, with Tidio chat and browser voice navigation.
+- **Repository baseline:** package.json declares Next.js 15.1.0, React 19 ranges and TypeScript 5; pnpm lockfile is present. This is not a claim that the deployed site uses the same versions.
+- **Review priorities:** supported framework updates, accessible keyboard navigation, graceful fallback for speech recognition and safe third-party integrations.
+
+### Developer verification
+
+Use the existing pnpm lockfile. Run `pnpm install --frozen-lockfile`, `pnpm type-check`, `pnpm lint`, `pnpm test -- --runInBand` and `pnpm build`. These commands are declared in the manifest; their current results have not been verified. Weekly dependency update proposals are configured in [Dependabot](.github/dependabot.yml); review and test before merging.
+
+**Maintenance note:** Next.js 15.1.0 is an old patch release. Prioritize security review and a tested migration to a supported release using the [official support policy](https://nextjs.org/support-policy). No runtime dependencies were changed in this documentation update.
 
 ## 📱 Supademo Interactive Walkthrough Guide
 
@@ -163,7 +178,7 @@ RootLayout
 
 ## 🛠️ Complete Tech Stack
 
-- **Core:** Next.js 14, TypeScript 5.3, Node.js 20.x, pnpm
+- **Core:** Next.js 15.1.0, TypeScript 5.3, Node.js 20.x, pnpm
 - **Frontend:** Tailwind CSS 3.4, Radix UI, Framer Motion, Lucide React, Inter font, React Context + Hooks
 - **Testing & Tools:** ESLint, Prettier, Jest, Husky, GitHub Actions  
 - **Integrations:** Tidio Chat with Lyro AI Agent, Vercel (with Edge Functions & Analytics)
